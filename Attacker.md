@@ -1,2 +1,2 @@
 ![costume1](https://github.com/Miles4Daze/game-of-guns/assets/62679308/3b72750c-df8b-4e41-8552-53ce76009ebc)
-The Attacker is a red, offence enemy, which shoots red, homing bullets and chases the player.
+The Attacker is a red, offense enemy, which shoots red, homing bullets and chases the player.
