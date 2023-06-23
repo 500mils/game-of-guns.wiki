@@ -1,0 +1,2 @@
+![costume1 (1)](https://github.com/Miles4Daze/game-of-guns/assets/62679308/d2c81e50-4ac9-4118-beea-bf3636ea82af)
+The Roamer is an orange, offense enemy that bounces off walls and goes in straight lines, much like it's bullets.
